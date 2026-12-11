@@ -1,0 +1,46 @@
+/* Material UI (Rounded) icons behind a tiny wrapper: <Icon size={20} /> */
+import ArrowForward from "@mui/icons-material/ArrowForwardRounded";
+import NorthEast from "@mui/icons-material/NorthEastRounded";
+import ArrowUpward from "@mui/icons-material/ArrowUpwardRounded";
+import ChevronL from "@mui/icons-material/ChevronLeftRounded";
+import ChevronR from "@mui/icons-material/ChevronRightRounded";
+import DownloadI from "@mui/icons-material/DownloadRounded";
+import MenuI from "@mui/icons-material/MenuRounded";
+import CloseI from "@mui/icons-material/CloseRounded";
+import DarkMode from "@mui/icons-material/DarkModeRounded";
+import LightMode from "@mui/icons-material/LightModeRounded";
+import Work from "@mui/icons-material/WorkRounded";
+import School from "@mui/icons-material/SchoolRounded";
+import Place from "@mui/icons-material/PlaceRounded";
+import CodeI from "@mui/icons-material/CodeRounded";
+import MailI from "@mui/icons-material/MailRounded";
+import PhoneI from "@mui/icons-material/PhoneRounded";
+import SendI from "@mui/icons-material/SendRounded";
+import CheckI from "@mui/icons-material/CheckRounded";
+import OpenInNew from "@mui/icons-material/OpenInNewRounded";
+import FormatQuote from "@mui/icons-material/FormatQuoteRounded";
+import GitHubI from "@mui/icons-material/GitHub";
+import Chat from "@mui/icons-material/ChatBubbleRounded";
+import SmartToy from "@mui/icons-material/SmartToyRounded";
+import HomeI from "@mui/icons-material/HomeRounded";
+import Person from "@mui/icons-material/PersonRounded";
+import Layers from "@mui/icons-material/LayersRounded";
+import Keyboard from "@mui/icons-material/KeyboardRounded";
+import Folder from "@mui/icons-material/FolderSpecialRounded";
+import Timeline from "@mui/icons-material/TimelineRounded";
+import Forum from "@mui/icons-material/ForumRounded";
+import ContactMail from "@mui/icons-material/ContactMailRounded";
+import Dns from "@mui/icons-material/DnsRounded";
+import Web from "@mui/icons-material/WebRounded";
+import Brush from "@mui/icons-material/BrushRounded";
+import Monitor from "@mui/icons-material/DesktopWindowsRounded";
+import Bolt from "@mui/icons-material/BoltRounded";
+
+const w = (I) => function Icon({ size = 24, style, ...p }) { return <I aria-hidden="true" style={{ width: size, height: size, flex: "none", ...style }} {...p} />; };
+
+export const ArrowRight = w(ArrowForward), ArrowUpRight = w(NorthEast), ArrowUp = w(ArrowUpward), ChevronLeft = w(ChevronL), ChevronRight = w(ChevronR);
+export const Download = w(DownloadI), Menu = w(MenuI), X = w(CloseI), Moon = w(DarkMode), Sun = w(LightMode);
+export const Briefcase = w(Work), GraduationCap = w(School), MapPin = w(Place), Code2 = w(CodeI), Mail = w(MailI), Phone = w(PhoneI);
+export const Send = w(SendI), Check = w(CheckI), ExternalLink = w(OpenInNew), Quote = w(FormatQuote), Github = w(GitHubI), MessageCircle = w(Chat), Bot = w(SmartToy);
+export const Home = w(HomeI), User = w(Person), LayersIcon = w(Layers), KeyboardIcon = w(Keyboard), FolderIcon = w(Folder), TimelineIcon = w(Timeline), ForumIcon = w(Forum);
+export const ContactIcon = w(ContactMail), DnsIcon = w(Dns), WebIcon = w(Web), BrushIcon = w(Brush), MonitorIcon = w(Monitor), BoltIcon = w(Bolt);
